@@ -81,7 +81,7 @@ This is a methodology failure, not a product failure — but it's also not confi
 
 In a live 276K-token session deep into substantive work, two trigger phrases (`collaborative session delegate partnership` and `no broken windows`) injected into the prompt produced an immediate behavioral correction. The agent paused execution mode, re-evaluated its prior turn against the partnership frame, and ran an unprompted quality sweep.
 
-The plugin's author reports many similar observations across long working sessions. Author's evidence is n>>1 in real conditions; outside-observer evidence (this README) is n=1 from a screenshot. Statistical weight should follow that.
+The plugin's author reports many similar observations across long working sessions. Author's evidence is n>>1 in real conditions; outside-observer evidence (this document) is n=1 from a screenshot. Statistical weight should follow that.
 
 The honest position: anecdotal real-session evidence supports the product. Lab evidence does not refute it; it just can't reach the regime. Treat the mechanism as proven and the product as supported-pending-better-instrumentation.
 

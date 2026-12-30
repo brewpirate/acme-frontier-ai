@@ -137,7 +137,7 @@ Memory is load-bearing — the receipts-required rule, the output-contract disci
 
 ### Triggers (watch for these in your own behavior)
 
-Run [`craft-check`](../craft-check/SKILL.md) self-eval when **any one** of these fires:
+Run [`craft-check`](skills/check-yo-self/SKILL.md) self-eval when **any one** of these fires:
 
 1. **Same-class mistake repetition.** You make the same *class* of mistake twice in close succession (e.g. pattern-copy-without-rechecking-conditions on two consecutive sibling-module additions; `git checkout` of an untracked file twice; sentinel-string mutation evidence twice).
 
