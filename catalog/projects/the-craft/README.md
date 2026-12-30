@@ -52,7 +52,7 @@ You have to be okay with being wrong. The agent will push back. Sometimes you'll
 
 ## Install
 
-Three files, plus a reference in your `CLAUDE.md`:
+Four files, plus a reference in your `CLAUDE.md`:
 
 ```
 .claude/
@@ -92,11 +92,6 @@ Supporting reading (optional):
 
 | File | What it covers |
 |------|---------------|
-| `PRIMER.md` | The methodology orientation - core insight, golden rule, operating principles |
-| `ROLES.md` | The role patterns - Advisor / Builder / Reviewer / Bridge / Maid |
-| `NAMING_PROTOCOL.md` | How role-articulate names function as calibration anchors |
-| `BRAKES_AND_HELMET.md` | Prevention vs mitigation - the discipline of operating without training wheels |
-| `EXTENDING.md` | How to add your own language-specific or project-specific rules |
 | `BEFORE_YOU_ADOPT.md` | Honest framing about what this is, isn't, and what it asks of you |
 
 ## The golden rule

@@ -138,7 +138,7 @@ You'll be asked file-by-file before any write. Files that already have correct t
 /total-recall:schedule
 ```
 
-Discovers files with `trigger_phrase` in frontmatter and offers to schedule each one for periodic re-injection. You pick which files matter and how often (10m, 15m, 20m, 30m).
+Discovers files with `trigger_phrase` in frontmatter and offers to schedule each one for periodic re-injection. You pick which files matter and how often (5m, 10m, 15m, 20m, 30m, 1h).
 
 A typical setup:
 
@@ -191,7 +191,7 @@ A: Look at the file. Five AI agents couldn't agree on what it's about — usuall
 A: The trigger generation is useful on its own (resonance linting). Recall via the rule (`rules/recall-index.md`) is a softer hint that depends on the AI choosing to consult the index — less reliable than scheduled re-injection. The schedule path is the one with anecdotal evidence of behavioral effect.
 
 **Q: What if I'm not sure whether this is helping?**
-A: It's hard to A/B test honestly — the conditions where attention decay matters are hard to reproduce on demand. Try it in real sessions and judge by feel; turn schedules off and see if drift returns. The README's Behavioral Efficacy section is honest about the measurement difficulty.
+A: It's hard to A/B test honestly — the conditions where attention decay matters are hard to reproduce on demand. Try it in real sessions and judge by feel; turn schedules off and see if drift returns. The Behavioral efficacy section of [docs/EVIDENCE.md](EVIDENCE.md) is honest about the measurement difficulty.
 
 ---
 

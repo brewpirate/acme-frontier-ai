@@ -51,7 +51,7 @@ So even if you never trust the recall mechanism, the scan output tells you which
 
 We have many anecdotal observations of triggers working in real working sessions, including ones where the AI visibly corrected its own behavior the moment a trigger phrase was injected.
 
-We also have three controlled lab tests where we couldn't measure any effect at all — but we also couldn't reproduce the lab conditions where the problem actually appears (long, organic, multi-hour working sessions with real context decay). The lab tests don't refute the real-session observations; they just can't confirm them. The README has the full accounting under "Behavioral Efficacy: What We Tested."
+We also have three controlled lab tests where we couldn't measure any effect at all — but we also couldn't reproduce the lab conditions where the problem actually appears (long, organic, multi-hour working sessions with real context decay). The lab tests don't refute the real-session observations; they just can't confirm them. docs/EVIDENCE.md has the full accounting under "Behavioral efficacy (mixed)."
 
 The mechanism (the AI naming its own associative keys, model by model) is well-evidenced. The product (re-injecting those keys actually keeps long sessions on track) is supported by anecdotes pending better instrumentation. Fair to use, fair to be skeptical of, fair to test on your own work and decide.
 
@@ -63,6 +63,8 @@ The mechanism (the AI naming its own associative keys, model by model) is well-e
 
 ## Next reads
 
-- **README.md** — the technical overview, architecture, test data, full honesty section.
+- **README.md** — the technical overview and command reference.
+- **docs/EVIDENCE.md** — test data, full honesty section.
+- **docs/ARCHITECTURE.md** — architecture.
 - **docs/QUICKSTART.md** — first five minutes, three commands, what you'll see.
 - **docs/research/FEASIBILITY.md** — for the AI-research-curious, the mechanism analysis.

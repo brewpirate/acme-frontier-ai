@@ -156,7 +156,8 @@ After enough sessions, a few stable habits emerge:
 
 ## See also
 
-- [README.md](../README.md) — full technical overview, test data, honesty section
+- [README.md](../README.md) — technical overview and command reference
+- [docs/EVIDENCE.md](EVIDENCE.md) — test data, honesty section
 - [docs/EXPLAINED.md](EXPLAINED.md) — plain-language framing
 - [docs/QUICKSTART.md](QUICKSTART.md) — three-command setup
 - [skills/schedule/SKILL.md](../skills/schedule/SKILL.md) — the skill's own implementation spec
